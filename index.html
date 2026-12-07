@@ -1,51 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Berke Tozlu</title>
-  <style>
-    body {
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      max-width: 680px;
-      margin: 0 auto;
-      padding: 48px 20px;
-      line-height: 1.6;
-      color: #222;
-      background: #fafafa;
-    }
-    h1 { margin-bottom: 4px; }
-    .subtitle { color: #666; margin-top: 0; }
-    h2 {
-      margin-top: 40px;
-      border-bottom: 1px solid #ddd;
-      padding-bottom: 4px;
-      font-size: 1.2rem;
-    }
-    a { color: #0366d6; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    ul { padding-left: 20px; }
-    footer { margin-top: 60px; font-size: 0.85rem; color: #999; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berke Tozlu</title>
+<style>
+:root {
+  --paper: #fbf8f2;
+  --ink: #262a33;
+  --muted: #6c6f78;
+  --brown: #22304a;
+  --rust: #b0662a;
+  --rule: #e5ded2;
+  --cream: #f7f1e6;
+  --accent-line: #b0662a;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Palatino, "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--rust);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:hover { color: #8a4c1c; }
+
+/* header panel */
+#header {
+  background: var(--brown);
+  color: var(--cream);
+  border-bottom: 4px solid var(--accent-line);
+}
+#header .inner {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 34px 24px 18px;
+}
+#header .name {
+  font-size: 32px;
+  margin: 0;
+  letter-spacing: 0.01em;
+}
+#header .role {
+  margin: 2px 0 18px;
+  color: #c9cfdb;
+  font-style: italic;
+  font-size: 17px;
+}
+#header .nav a {
+  color: var(--cream);
+  text-decoration: none;
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+  font-size: 17px;
+  margin-right: 22px;
+}
+#header .nav a:hover { text-decoration: underline; }
+
+/* content */
+#content {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px 24px 40px;
+}
+h2 {
+  font-size: 19px;
+  font-weight: normal;
+  font-variant: small-caps;
+  letter-spacing: 0.06em;
+  color: var(--rust);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 4px;
+  margin: 36px 0 14px;
+}
+.note-desc {
+  color: var(--muted);
+  font-size: 16px;
+  margin-top: 2px;
+}
+
+#footer {
+  max-width: 720px;
+  margin: 0 auto 40px;
+  padding: 0 24px;
+  color: var(--muted);
+  font-size: 14px;
+}
+#footer p {
+  margin: 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+}
+
+@media (max-width: 560px) {
+  body { font-size: 17px; }
+  #header .inner { padding-top: 26px; }
+  #header .name { font-size: 28px; }
+  #header .nav a { display: inline-block; margin-bottom: 4px; }
+}
+</style>
 </head>
 <body>
 
-  <h1>Your Name</h1>
-  <p class="subtitle">M.Sc. student at Heidelberg University</p>
+<div id="header">
+  <div class="inner">
+    <p class="name">Berke Tozlu</p>
+    <p class="role">M.Sc. Physics student</p>
+    <div class="nav">
+      <a href="index.html">Home</a>
+    </div>
+  </div>
+</div>
+
+<div id="content">
 
   <h2>About</h2>
   <p>
-    I am interested in constructive analysis of real-time fermions and renormalization theory.
+    I am a Master’s student in physics at Heidelberg University, writing my thesis
+    with Manfred Salmhofer. My interests lie in the rigorous treatment of quantum
+    field theory and many-body fermions using tools from mathematical analysis.
+  </p>
+  <p>
+    My current research concerns non-equilibrium quantum many-body theory, with an
+    emphasis on renormalization methods and the relation between microscopic
+    dynamics and kinetic descriptions.
   </p>
 
+  <h2>Notes</h2>
+  <p>
+    <a href="summary_advancedqft_berke.pdf">Summary of Advanced Quantum Field Theory</a> (pdf, March 2026)
+    <br>
+    <span class="note-desc">Written as preparation for an oral exam, mostly based on the lectures of
+    T.&nbsp;Weigand, J.&nbsp;Berges and J.&nbsp;M.&nbsp;Pawlowski.</span>
+  </p>
+  <p>
+    Perturbative Renormalization and the BPHZ Theorem:
+    <a href="rivasseau_notes.pdf">typeset</a> (pdf) /
+    <a href="rivasseau_notes_handwritten.pdf">handwritten</a> (pdf)
+    <br>
+    <span class="note-desc">Notes on V.&nbsp;Rivasseau's <i>From Perturbative to Constructive Renormalization</i>:
+    multiscale analysis, the uniform Weinberg theorem, Zimmermann's forest formula and the BPHZ theorem.</span>
+  </p>
 
   <h2>Contact</h2>
-  <ul>
-    <li>Email: <a href="mailto:ali.tozlu@stud.uni-heidelberg.de">ali.tozlu@stud.uni-heidelberg.de</a></li>
-    <li>GitHub: <a href="https://github.com/berketozlu-phy">github.com/berketozlu-phy</a></li>
-  </ul>
+  <p><a href="mailto:ali.tozlu@stud.uni-heidelberg.de">ali.tozlu@stud.uni-heidelberg.de</a></p>
 
-  <footer>© 2026 Berke Tozlu</footer>
+</div>
+
+<div id="footer"><p>Last updated: December 2026</p></div>
 
 </body>
 </html>
